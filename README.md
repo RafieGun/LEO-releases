@@ -1,5 +1,7 @@
 # LEO
 
+Website: https://leo.gunsolusi.com · Made by Gunera.
+
 A voice assistant for Windows. Say "Halo Leo", talk in Indonesian, and LEO opens apps, searches the web,
 controls the laptop and answers out loud. The listening and the speech-to-text run on your laptop; only
 the text goes to the AI you pick (Claude, Codex or Gemini).
@@ -23,14 +25,17 @@ Windows 10 or 11, 64-bit. About 1.5 GB of disk space plus the speech models.
 
 ## Updates
 
-LEO checks for new versions twice a day and installs them while you're not using it (Settings > General
-can turn that off, or switch to the Beta channel). Updates are signed, a version that fails to start is
+LEO checks for new versions and asks before installing one (Settings > General switches to the Beta
+channel). Updates are signed, a version that fails to start is
 rolled back, and your settings, history and keys stay.
 
 ## Privacy
 
-Full policy: https://rafiegun.github.io/LEO-releases/privacy-policy.html
+Full policy: https://leo.gunsolusi.com/privacy
 
 - API keys are stored in Windows Credential Manager, not in LEO's files.
 - Settings, conversation history and the optional voice clips stay in `%APPDATA%\LEO` on your laptop.
+- Sharing with the LEO team (your name and email, LEO and Windows version, brain name, error counts) only if
+  you choose "Boleh" when you sign in. Never your conversations, files or voice. Turn it off or delete it in
+  Settings > Permissions.
 - Gemini's free tier: Google may use what you send to improve its products.
